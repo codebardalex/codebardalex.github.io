@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Thompson | CodeBardAlex - Junior Developer</title>
+    <meta name="description" content="Personal portfolio of Alex Thompson (CodeBardAlex), a junior developer learning to code and sharing the journey through projects and blog posts.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>CodeBardAlex<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#blog" class="nav-link">Blog</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-title">Alex Thompson</h1>
+                <p class="hero-subtitle">Junior Developer & Aspiring Code Storyteller</p>
+                <p class="hero-description">
+                    I believe every line of code tells a story. Currently learning the language of technology 
+                    so I can write stories that not only run but also resonate.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="https://github.com/codebardalex" target="_blank" rel="noopener" class="btn btn-secondary">
+                        <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                        GitHub
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-window">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="code-title">hello_world.js</span>
+                    </div>
+                    <pre class="code-content"><code><span class="keyword">const</span> <span class="variable">developer</span> = {
+  <span class="property">name</span>: <span class="string">"Alex Thompson"</span>,
+  <span class="property">alias</span>: <span class="string">"CodeBardAlex"</span>,
+  <span class="property">status</span>: <span class="string">"Learning"</span>,
+  <span class="property">passion</span>: <span class="string">"Storytelling with code"</span>
+};
+
+<span class="keyword">function</span> <span class="function">greet</span>() {
+  <span class="keyword">return</span> <span class="string">`Welcome to my journey!`</span>;
+}
+
+<span class="comment">// The adventure begins...</span>
+console.<span class="function">log</span>(<span class="function">greet</span>());</code></pre>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </header>
+
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a junior developer with a background in creative writing, currently taking my first steps 
+                        into the world of technology. I view coding as a new form of storytelling, where every function 
+                        is a plot device and every bug is a plot twist waiting to be resolved.
+                    </p>
+                    <p>
+                        My journey into programming started with curiosity and a desire to create. I'm methodical in my 
+                        approach to learning, documenting my adventures for others to follow. I embrace the trial-and-error 
+                        nature of development, viewing each challenge as an opportunity to grow.
+                    </p>
+                    <div class="about-traits">
+                        <div class="trait">
+                            <span class="trait-icon">🔍</span>
+                            <h3>Inquisitive</h3>
+                            <p>Always exploring new technologies and asking questions</p>
+                        </div>
+                        <div class="trait">
+                            <span class="trait-icon">📝</span>
+                            <h3>Reflective</h3>
+                            <p>Documenting my learning journey to help others</p>
+                        </div>
+                        <div class="trait">
+                            <span class="trait-icon">💪</span>
+                            <h3>Resilient</h3>
+                            <p>Embracing failure as part of the learning process</p>
+                        </div>
+                        <div class="trait">
+                            <span class="trait-icon">✨</span>
+                            <h3>Creative</h3>
+                            <p>Using storytelling to explain complex concepts</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-skills">
+                    <h3>Currently Learning</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML & CSS</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 70%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 50%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Git & GitHub</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 45%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Responsive Design</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 55%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">Learning exercises and experiments in code</p>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-icon">🏠</div>
+                    <h3>Personal Portfolio</h3>
+                    <p>My digital home on the web. Built with HTML, CSS, and vanilla JavaScript to showcase my journey and projects.</p>
+                    <div class="project-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <div class="project-status">
+                        <span class="status-badge current">Current Project</span>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-icon">📖</div>
+                    <h3>Interactive Fiction Game</h3>
+                    <p>A "Choose Your Own Adventure" style game combining my love for storytelling with JavaScript logic.</p>
+                    <div class="project-tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">DOM</span>
+                        <span class="tag">State Management</span>
+                    </div>
+                    <div class="project-status">
+                        <span class="status-badge planned">Planned</span>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-icon">🍳</div>
+                    <h3>Recipe Finder</h3>
+                    <p>A web app to discover recipes based on available ingredients. My first foray into working with APIs.</p>
+                    <div class="project-tags">
+                        <span class="tag">API</span>
+                        <span class="tag">Fetch</span>
+                        <span class="tag">JSON</span>
+                    </div>
+                    <div class="project-status">
+                        <span class="status-badge planned">Planned</span>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-icon">⏱️</div>
+                    <h3>Pomodoro Timer</h3>
+                    <p>A productivity tool using the Pomodoro Technique. Learning about timers and browser notifications.</p>
+                    <div class="project-tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Timers</span>
+                        <span class="tag">Notifications</span>
+                    </div>
+                    <div class="project-status">
+                        <span class="status-badge planned">Planned</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="section blog">
+        <div class="container">
+            <h2 class="section-title">The Scripted Journey</h2>
+            <p class="section-subtitle">Chronicles of a developer in training</p>
+            <div class="blog-preview">
+                <article class="blog-card featured">
+                    <div class="blog-meta">
+                        <span class="blog-category">Genesis Block</span>
+                        <span class="blog-date">Coming Soon</span>
+                    </div>
+                    <h3>Why I Started Coding: A Writer's Perspective</h3>
+                    <p>
+                        The story of how a creative writer discovered that code is just another form of storytelling, 
+                        and why I decided to embark on this new adventure.
+                    </p>
+                    <a href="#" class="read-more">Read More →</a>
+                </article>
+                <div class="blog-series">
+                    <h4>Upcoming Series</h4>
+                    <ul>
+                        <li>
+                            <span class="series-icon">📚</span>
+                            <div>
+                                <strong>Codex of Concepts</strong>
+                                <p>Breaking down programming concepts with creative analogies</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="series-icon">🗺️</span>
+                            <div>
+                                <strong>Project Chronicles</strong>
+                                <p>Detailed walkthroughs from conception to deployment</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="series-icon">🐛</span>
+                            <div>
+                                <strong>Debugging Diaries</strong>
+                                <p>Honest stories about bugs and the "aha!" moments</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="section-subtitle">I'm always excited to meet fellow learners and developers</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <blockquote class="contact-quote">
+                        "Every expert was once a beginner. I'm at the beginning of my story, 
+                        and I'd love to hear yours."
+                    </blockquote>
+                    <div class="social-links">
+                        <a href="https://github.com/codebardalex" target="_blank" rel="noopener" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Alex Thompson (CodeBardAlex). Built with curiosity and determination.</p>
+            <p class="footer-tagline">Every line of code is a sentence in a larger story.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
